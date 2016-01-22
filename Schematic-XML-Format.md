@@ -18,7 +18,7 @@ The next lines starting with <node describes the nodes.
 
 * nparam - This value are loaded to the node. Each node can recieve further information like Ports, Time,.. . The Seperator is the %-Charakter
 
-*pos - This is the position of the node in the Commander-App. (x:y)
+* pos - This is the position of the node in the Commander-App. (x:y)
 
 * is_static - If this is true, the node will only execute at start
 
