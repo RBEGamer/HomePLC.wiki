@@ -20,13 +20,13 @@ The next lines starting with <node describes the nodes.
 
 *pos - This is the position of the node in the Commander-App. (x:y)
 
-*is_static - If this is true, the node will only execute at start
+* is_static - If this is true, the node will only execute at start
 
-*use_timer - Needs the Node a deltatime (for countdown and other timing purposes)
+* use_timer - Needs the Node a deltatime (for countdown and other timing purposes)
 
-*use_serial - Should the node recieve all serial data comminf fromt the system-bus
+* use_serial - Should the node recieve all serial data comminf fromt the system-bus
 
-*is_lua_node - Is this a Lua-Node which executes an *.lua-file
+* is_lua_node - Is this a Lua-Node which executes an *.lua-file
 
 *requires_extention - Is this node connected with a hardware extention
 
